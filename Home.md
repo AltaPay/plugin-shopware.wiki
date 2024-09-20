@@ -43,29 +43,29 @@ be provided by AltaPay.
 
 3. After the extension is uploaded successfully, click on **Install** button for installation.
 
-   ![shopware_install_altapay_extension](Docs/Installation/shopware_install_altapay_extension.png)
+   ![shopware_install_altapay_extension](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Installation/shopware_install_altapay_extension.png)
 
 ## Configuration
 
 1. Go to **Extensions** > **My extensions** and find the **AltaPay** extension. This can be done by searching for **AltaPay**. Click on **Configure** for the extension.
 
-   ![shopware_altapay_extension_configure](Docs/Configuration/shopware_altapay_extension_configure.png)
+   ![shopware_altapay_extension_configure](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_altapay_extension_configure.png)
 
 2. Choose required environment and add respective Gateway ShopName, Username & Password.
 
-   ![shopware_setup_altapay_credentials](Docs/Configuration/shopware_setup_altapay_credentials.png)
+   ![shopware_setup_altapay_credentials](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_setup_altapay_credentials.png)
 
 3. Enable **Keep order in open state** setting if you don't want to change the order state to `Processing` when customer has completed the payment flow.
 
-   ![shopware_altapay_extension_configure_keep_order_open](Docs/Configuration/shopware_altapay_extension_configure_keep_order_open.png)
+   ![shopware_altapay_extension_configure_keep_order_open](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_altapay_extension_configure_keep_order_open.png)
 
 4. To add the payment methods, go to **Settings** > **Shop** > **Payment methods**. This will fetch the list of payment methods for the checkout page.
 
-   ![shopware_payment_methods](Docs/Configuration/shopware_payment_methods.png)
+   ![shopware_payment_methods](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_payment_methods.png)
 
 5. To set up a new payment method click on **Add payment method** button from the top-right corner.
 
-   ![shopware_add_payment_method](Docs/Configuration/shopware_add_payment_method.png)
+   ![shopware_add_payment_method](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_add_payment_method.png)
 
 6. When setting up a payment method you can select the **Name** and **Logo** that is going to be shown on the checkout page.
  
@@ -75,13 +75,13 @@ be provided by AltaPay.
 
 9. Enable the option **Allow payment change after checkout** to allow users to retry payment using the same or different payment method in case it fails, or they cancel it.
 
-   ![shopware_terminal_config](Docs/Configuration/shopware_terminal_config.png)
+   ![shopware_terminal_config](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_terminal_config.png)
 
 10. Click the **Save** button.
 
 11. Once saved, a new section **Custom fields** will appear with **Auto Capture** option and **AltaPay Terminal ID** field in which you must add the name of the terminal from AltaPay.  
 
-    ![shopware_configure_altapay_terminal_detail](Docs/Configuration/shopware_configure_altapay_terminal_detail.png)
+    ![shopware_configure_altapay_terminal_detail](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_configure_altapay_terminal_detail.png)
 
 12. Click the **Save** button again.
 
@@ -89,15 +89,15 @@ be provided by AltaPay.
  
 14. In the **General** tab, scroll down to the **Payment and shipping** section & search by name for the payment method you just created.
 
-    ![shopware_show_payment_method_on_checkout.png](Docs/Configuration/shopware_show_payment_method_on_checkout.png)
+    ![shopware_show_payment_method_on_checkout.png](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_show_payment_method_on_checkout.png)
 
 15. Choose the payment method and click Save button in the top-right corner.
 
-    ![shopware_verify_payment_method.png](Docs/Configuration/shopware_verify_payment_method.png)
+    ![shopware_verify_payment_method.png](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_verify_payment_method.png)
 
 16. Once the payment methods are configured, you will be ready to process transactions through AltaPay.
 
-    ![shopware_checkout_page.png](Docs/Configuration/shopware_checkout_page.png)
+    ![shopware_checkout_page.png](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Configuration/shopware_checkout_page.png)
 
 
 ## Supported versions
