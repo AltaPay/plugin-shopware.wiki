@@ -39,7 +39,7 @@ be provided by AltaPay.
 
 2. Go to **Admin** > **Extensions** > **My extensions** and click on **Upload extension** from the top-right corner and upload the extension zip file.
 
-   ![shopware_extensions](Docs/Installation/shopware_extensions.png)
+   ![shopware_extensions](https://github.com/AltaPay/plugin-shopware/blob/main/Docs/Installation/shopware_extensions.png)
 
 3. After the extension is uploaded successfully, click on **Install** button for installation.
 
