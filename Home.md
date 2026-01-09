@@ -61,9 +61,11 @@ be provided by AltaPay.
 
     > **Note:** The **AltaPay ShopName** should match the subdomain at the beginning of your AltaPay URL. For example, if your payment URL is `https://demoshop.altapaysecure.com`, then the AltaPay ShopName is `demoshop`.
 
-3. Select the payment form logo to be displayed in the header of the payment form.
+3. Enable the **Change the order status to In-Progress after a successful payment** setting if you want to update the order status to **In Progress** automatically after a successful payment.
 
-4. From the Checkout Form Style dropdown, choose the preferred checkout form style.
+4. Select the payment form logo to be displayed in the header of the payment form.
+
+5. From the Checkout Form Style dropdown, choose the preferred checkout form style.
 
     `Legacy`
    
@@ -144,7 +146,7 @@ The new credentials can now be used as the API Username and API Password in the 
 - Shopware 6.6.x
 - Shopware 6.7.x
 
-The latest tested versions are `6.6.10.5` and `6.7.2.2`
+The latest tested versions are `6.6.9.0` and `6.7.5.1`
 
 ## Troubleshooting
 
